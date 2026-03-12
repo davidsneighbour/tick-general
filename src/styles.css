@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+.flash-primary {
+  animation: flash-primary 220ms ease-out;
+}
+
+.flash-secondary {
+  animation: flash-secondary 180ms ease-out;
+}
+
+@keyframes flash-primary {
+  0% {
+    box-shadow: 0 0 0 0 rgba(248, 250, 252, 0.7);
+    background: rgba(16, 185, 129, 0.55);
+  }
+  100% {
+    box-shadow: 0 0 0 40px rgba(248, 250, 252, 0);
+    background: rgba(16, 185, 129, 0);
+  }
+}
+
+@keyframes flash-secondary {
+  0% {
+    box-shadow: 0 0 0 0 rgba(248, 250, 252, 0.5);
+    background: rgba(59, 130, 246, 0.5);
+  }
+  100% {
+    box-shadow: 0 0 0 24px rgba(248, 250, 252, 0);
+    background: rgba(59, 130, 246, 0);
+  }
+}
